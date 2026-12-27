@@ -1,4 +1,4 @@
-# Lupin the 3rd: Lupin ni wa Shi o, Zenigata ni wa Koi o — English Translation
+# Lupin the 3rd: Lupin ni wa Shi o, Zenigata ni wa Koi o - English Translation
 
 **ルパン三世 ルパンには死を、銭形には恋を** · PlayStation 2 · SLPS-25740
 
