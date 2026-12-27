@@ -54,6 +54,12 @@ Until now the game was only available in Japanese and Italian.
 | Yay! Story movie cutscenes (hardsubbed English subtitles) | ✅ |
 | Voice acting | Japanese (kept) |
 
+## Limitation that couldn't be translated
+| Part | Status |
+|---|---|
+| Dialogues in real-time scenes that don't have texts placeholders (sorry) | ❌ |
+| Japanese texts shown in-game textures | ❌ |
+
 The full list is in [docs/TRANSLATION_SCOPE.md](docs/TRANSLATION_SCOPE.md).
 
 ## How to patch (The size of the patch is quite big due to hardsubbed movies)
