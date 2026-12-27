@@ -1,0 +1,4 @@
+pillow
+numpy
+openpyxl
+capstone   # only for tools/mdis.py (MIPS disassembler)
